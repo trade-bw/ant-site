@@ -1,0 +1,572 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Army of Ants ($ANT) | Borderless Solana AI Colony</title>
+    <meta name="description" content="Trillion-dollar AI community movements are locked behind US brokerage walls. $ANT turns the global AI wave into an open, borderless movement on Solana." />
+    <meta property="og:title" content="Army of Ants ($ANT) | Borderless Solana AI Colony" />
+    <meta property="og:description" content="Trillion-dollar AI community movements are locked behind US brokerage walls. $ANT turns the global AI wave into an open, borderless movement on Solana." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              display: ['Space Grotesk', 'sans-serif'],
+              mono: ['JetBrains Mono', 'monospace'],
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      .bg-grid-pattern {
+        background-size: 40px 40px;
+        background-image: linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                          linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      }
+      .bg-radial-glow {
+        background: radial-gradient(circle at 50% 0%, rgba(245, 158, 11, 0.15) 0%, rgba(16, 185, 129, 0.05) 35%, transparent 70%);
+      }
+      .glow-amber {
+        box-shadow: 0 0 25px -5px rgba(245, 158, 11, 0.3);
+      }
+      .glow-emerald {
+        box-shadow: 0 0 25px -5px rgba(16, 185, 129, 0.3);
+      }
+      @keyframes pulseGlow {
+        0%, 100% { opacity: 0.4; transform: scale(1); }
+        50% { opacity: 0.8; transform: scale(1.05); }
+      }
+      .animate-pulse-glow {
+        animation: pulseGlow 4s ease-in-out infinite;
+      }
+    </style>
+    <script>
+      // Standalone Token Configuration (Edit here to update instantly)
+      window.TOKEN_CONFIG = {
+        TOKEN_LIVE: false,
+        CONTRACT_ADDRESS: "ANTsbX82n7k3JqWz9v5mQx4pL8tN6sK2f1vH7gR4yE3",
+        JUPITER_URL: "https://jup.ag/",
+        TELEGRAM_URL: "https://t.me/ArmyofAnts",
+        TWITTER_URL: "https://x.com/armyofANT",
+        DEXSCREENER_URL: "https://dexscreener.com/solana/"
+      };
+    </script>
+  </head>
+  <body class="bg-[#09090B] text-zinc-100 font-sans selection:bg-amber-500 selection:text-black antialiased overflow-x-hidden">
+
+    <!-- Background Cyber Grid & Glow -->
+    <div class="absolute inset-0 bg-grid-pattern pointer-events-none opacity-40 z-0"></div>
+    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[500px] bg-radial-glow pointer-events-none z-0"></div>
+
+    <!-- Sticky Navigation Bar -->
+    <nav class="border-b border-zinc-800/80 bg-[#09090B]/90 backdrop-blur-xl sticky top-0 z-40 transition-all">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between">
+        
+        <!-- Left Logo -->
+        <div class="flex items-center gap-2.5 cursor-pointer" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })">
+          <div class="relative w-9 h-9 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-br from-amber-500/20 to-emerald-500/20 border border-amber-500/40 flex items-center justify-center glow-amber">
+            <svg class="w-5 h-5 sm:w-6 sm:h-6 text-amber-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="3" />
+              <path d="M12 2v4" />
+              <path d="M12 18v4" />
+              <path d="M4.93 4.93l2.83 2.83" />
+              <path d="M16.24 16.24l2.83 2.83" />
+              <path d="M2 12h4" />
+              <path d="M18 12h4" />
+              <path d="M4.93 19.07l2.83-2.83" />
+              <path d="M16.24 7.76l2.83-2.83" />
+            </svg>
+            <div class="absolute -top-1 -right-1 w-2.5 h-2.5 sm:w-3 sm:h-3 bg-emerald-500 rounded-full animate-ping"></div>
+            <div class="absolute -top-1 -right-1 w-2.5 h-2.5 sm:w-3 sm:h-3 bg-emerald-500 rounded-full"></div>
+          </div>
+          <div>
+            <div class="flex items-center gap-1.5 sm:gap-2">
+              <span class="font-extrabold text-base sm:text-lg tracking-tight font-display text-white">ARMY OF ANTS</span>
+              <span class="font-mono text-[10px] sm:text-xs px-1.5 py-0.5 rounded bg-amber-500/10 text-amber-400 border border-amber-500/30">$ANT</span>
+            </div>
+            <p class="text-[9px] sm:text-[10px] text-zinc-400 font-mono tracking-wider uppercase">Borderless Solana AI Colony</p>
+          </div>
+        </div>
+
+        <!-- Desktop Links -->
+        <div class="hidden md:flex items-center gap-8 text-sm font-medium text-zinc-300 font-display">
+          <a href="#bento" class="hover:text-amber-400 transition-colors">The Colony</a>
+          <a href="#thesis" class="hover:text-amber-400 transition-colors">Wall Street vs. Colony</a>
+          <a href="#tokenomics" class="hover:text-amber-400 transition-colors">Tokenomics</a>
+          <a href="#roadmap" class="hover:text-amber-400 transition-colors">Roadmap</a>
+          <a href="#buy" class="hover:text-amber-400 transition-colors">How to Buy</a>
+        </div>
+
+        <!-- Right Socials & CTAs -->
+        <div class="hidden sm:flex items-center gap-3">
+          <a href="https://x.com/armyofANT" target="_blank" rel="noopener noreferrer" class="p-2.5 rounded-lg bg-zinc-900 border border-zinc-800 text-zinc-400 hover:text-white hover:border-zinc-700 transition-all" title="X (Twitter)">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="https://t.me/ArmyofAnts" target="_blank" rel="noopener noreferrer" class="p-2.5 rounded-lg bg-zinc-900 border border-zinc-800 text-zinc-400 hover:text-white hover:border-zinc-700 transition-all" title="Telegram Community">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69.01-.03.01-.14-.07-.2-.08-.06-.19-.04-.27 0-.12.07-1.99 1.27-5.62 3.72-.53.36-1.01.54-1.44.53-.47-.02-1.37-.26-2.03-.48-.82-.27-1.47-.42-1.42-.88.03-.25.38-.51 1.05-.78 4.11-1.79 6.85-2.97 8.22-3.55 3.91-1.67 4.72-1.96 5.25-1.97.12 0 .39.03.56.17.14.12.18.28.2.45-.02.07-.02.13-.04.2z"/></svg>
+          </a>
+
+          <a href="https://t.me/ArmyofAnts" target="_blank" rel="noopener noreferrer" class="relative group overflow-hidden rounded-xl p-[1px] font-semibold text-sm">
+            <span class="absolute inset-0 bg-gradient-to-r from-amber-500 to-emerald-500 animate-pulse-glow"></span>
+            <div class="relative px-5 py-2.5 bg-zinc-950 rounded-[11px] flex items-center gap-2 text-amber-400 group-hover:bg-zinc-900 transition-colors">
+              <span>Join Telegram</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative py-10 sm:py-16 lg:py-20 overflow-x-hidden z-10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full box-border">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+          
+          <!-- Left Column: Text & CTAs -->
+          <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+            
+            <!-- Top Badge -->
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-[11px] sm:text-xs font-mono font-medium tracking-wide max-w-full">
+              <span class="relative flex h-2 w-2 shrink-0">
+                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75"></span>
+                <span class="relative inline-flex rounded-full h-2 w-2 bg-amber-500"></span>
+              </span>
+              <span class="truncate">BORDERLESS SOLANA TOKEN • GLOBAL RETAIL ACCESS</span>
+            </div>
+
+            <!-- Headline -->
+            <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white font-display leading-[1.1]">
+              NOT JUST FOR WALL STREET BILLIONAIRES. <br class="hidden sm:inline" />
+              <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 via-orange-400 to-emerald-400">
+                BUILT FOR THE WORLD.
+              </span>
+            </h1>
+
+            <!-- Subheadline -->
+            <p class="text-sm sm:text-lg text-zinc-300 max-w-xl mx-auto lg:mx-0 font-normal leading-relaxed">
+              Trillion-dollar AI community movements are locked behind US brokerage walls, accredited investor rules, and billionaire hedge funds. <span class="text-amber-400 font-semibold">$ANT</span> turns the global AI wave into an open, borderless movement on Solana—accessible to anyone, anywhere on Earth.
+            </p>
+
+            <!-- Action Buttons -->
+            <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3 pt-1 font-display">
+              <a href="https://t.me/ArmyofAnts" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-black font-bold text-base transition-all transform hover:-translate-y-0.5 shadow-lg shadow-amber-500/25 flex items-center justify-center gap-3">
+                <span>Join Official Telegram</span>
+              </a>
+              <a href="https://x.com/armyofANT" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-zinc-900 hover:bg-zinc-800 text-zinc-300 border border-zinc-700 font-bold text-base transition-all flex items-center justify-center gap-3">
+                <span>Follow on X</span>
+              </a>
+            </div>
+
+            <!-- Trust Metrics -->
+            <div class="pt-4 grid grid-cols-3 gap-3 max-w-md mx-auto lg:mx-0 border-t border-zinc-800/80">
+              <div>
+                <div class="font-mono text-xl sm:text-2xl font-bold text-white">0%</div>
+                <div class="text-[11px] text-zinc-400 font-mono">Buy / Sell Tax</div>
+              </div>
+              <div>
+                <div class="font-mono text-xl sm:text-2xl font-bold text-amber-400">190+</div>
+                <div class="text-[11px] text-zinc-400 font-mono">Countries Worldwide</div>
+              </div>
+              <div>
+                <div class="font-mono text-xl sm:text-2xl font-bold text-emerald-400">Solana</div>
+                <div class="text-[11px] text-zinc-400 font-mono">Lightning Speed</div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Right Column: Tokenomics & Global Access HUD Cards -->
+          <div class="lg:col-span-5 relative flex flex-col items-center justify-center pt-4 lg:pt-0 space-y-6">
+            <div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[260px] h-[360px] sm:w-[380px] sm:h-[480px] rounded-full bg-gradient-to-tr from-amber-500/10 via-emerald-500/10 to-transparent blur-3xl animate-pulse-glow pointer-events-none"></div>
+            
+            <!-- Tokenomics & Supply Distribution Card -->
+            <div class="relative w-full max-w-[360px] sm:max-w-[420px] rounded-3xl bg-zinc-900/85 border border-amber-500/30 p-5 sm:p-6 backdrop-blur-xl shadow-2xl overflow-hidden space-y-3.5 glow-amber">
+              <div class="flex items-center justify-between border-b border-zinc-800 pb-3">
+                <h3 class="font-display font-bold text-white text-sm sm:text-base">Tokenomics & Supply Distribution</h3>
+                <span class="font-mono text-[10px] px-2.5 py-1 rounded bg-amber-500/10 text-amber-400 border border-amber-500/35">100M FIXED</span>
+              </div>
+              <p class="text-xs text-zinc-300 leading-relaxed">
+                Ant ($ANT) is built for long-term utility with a fixed total supply of <span class="text-amber-400 font-bold">100,000,000 tokens</span>. No new tokens can ever be minted.
+              </p>
+              <div class="space-y-2.5 font-mono text-xs">
+                <div class="bg-zinc-950 p-3 rounded-xl border border-zinc-800/80 space-y-1">
+                  <div class="flex justify-between items-center text-amber-400 font-bold text-xs">
+                    <span>85% — Public Market & Liquidity</span>
+                    <span>85M</span>
+                  </div>
+                  <p class="text-[11px] text-zinc-400 font-sans leading-normal">
+                    Released fairly through Jupiter Studio bonding curve. Graduated liquidity automatically migrated & locked on Meteora.
+                  </p>
+                </div>
+                <div class="bg-zinc-950 p-3 rounded-xl border border-zinc-800/80 space-y-1">
+                  <div class="flex justify-between items-center text-emerald-400 font-bold text-xs">
+                    <span>10% — Core Treasury</span>
+                    <span>10M</span>
+                  </div>
+                  <p class="text-[11px] text-zinc-400 font-sans leading-normal">
+                    Fund ongoing product development, infrastructure, partnerships, and exchange listings.
+                  </p>
+                </div>
+                <div class="bg-zinc-950 p-3 rounded-xl border border-zinc-800/80 space-y-1">
+                  <div class="flex justify-between items-center text-amber-300 font-bold text-xs">
+                    <span>5% — Community Airdrop</span>
+                    <span>5M</span>
+                  </div>
+                  <p class="text-[11px] text-zinc-400 font-sans leading-normal">
+                    Reserved exclusively for early adopters, active community contributors, and ecosystem campaigns.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Global Access HUD Card -->
+            <div class="relative w-full max-w-[360px] sm:max-w-[420px] rounded-3xl bg-zinc-900/80 border border-zinc-800/90 p-5 sm:p-6 backdrop-blur-xl shadow-2xl overflow-hidden group space-y-4">
+              <div class="absolute inset-0 bg-grid-pattern opacity-30 pointer-events-none"></div>
+              
+              <div class="flex items-center justify-between border-b border-zinc-800 pb-3">
+                <div class="flex items-center gap-2">
+                  <span class="font-display font-bold text-white text-base">Global Access HUD</span>
+                </div>
+                <span class="font-mono text-[10px] px-2.5 py-1 rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/30">
+                  BORDERLESS
+                </span>
+              </div>
+
+              <div class="space-y-3 font-mono text-xs">
+                <div class="flex justify-between items-center bg-zinc-950 p-3 rounded-xl border border-zinc-800">
+                  <span class="text-zinc-400">Target Scale:</span>
+                  <span class="text-amber-400 font-bold">Global Retail Swarm</span>
+                </div>
+                <div class="flex justify-between items-center bg-zinc-950 p-3 rounded-xl border border-zinc-800">
+                  <span class="text-zinc-400">Brokerage Wall:</span>
+                  <span class="text-red-400 font-bold">100% Bypassed</span>
+                </div>
+                <div class="flex justify-between items-center bg-zinc-950 p-3 rounded-xl border border-zinc-800">
+                  <span class="text-zinc-400">Execution Speed:</span>
+                  <span class="text-emerald-400 font-bold">Sub-Second on Solana</span>
+                </div>
+                <div class="flex justify-between items-center bg-zinc-950 p-3 rounded-xl border border-zinc-800">
+                  <span class="text-zinc-400">Trading Access:</span>
+                  <span class="text-amber-400 font-bold">24/7/365 Worldwide</span>
+                </div>
+              </div>
+
+              <div class="pt-2 flex items-center justify-between text-[11px] font-mono text-zinc-500 border-t border-zinc-800/80">
+                <span>COLONY_GLOBAL_V1</span>
+                <span class="text-emerald-400 flex items-center gap-1">● UNSTOPPABLE</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </header>
+
+    <!-- Borderless Global Access Visual Strip -->
+    <div class="border-y border-zinc-800/80 bg-zinc-950 py-4 relative z-10 overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center font-mono text-xs sm:text-sm text-zinc-300">
+          <div class="flex items-center justify-center gap-2 bg-zinc-900/60 border border-zinc-800/80 py-3 px-4 rounded-xl">
+            <span class="text-lg">🌍</span>
+            <span>190+ Countries Supported</span>
+          </div>
+          <div class="flex items-center justify-center gap-2 bg-zinc-900/60 border border-zinc-800/80 py-3 px-4 rounded-xl">
+            <span class="text-lg">🚫</span>
+            <span>No US Brokerage or SSN Required</span>
+          </div>
+          <div class="flex items-center justify-center gap-2 bg-zinc-900/60 border border-zinc-800/80 py-3 px-4 rounded-xl">
+            <span class="text-lg">⚡</span>
+            <span>24/7 Instant Liquidity on Jupiter</span>
+          </div>
+          <div class="flex items-center justify-center gap-2 bg-zinc-900/60 border border-zinc-800/80 py-3 px-4 rounded-xl">
+            <span class="text-lg">🐜</span>
+            <span>100% Retail-Owned Swarm</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 2: Why the Colony? Bento Grid -->
+    <section id="bento" class="py-20 border-t border-zinc-800/80 relative z-10 bg-zinc-950/30">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-mono font-medium">
+            THE COLONY MANIFESTO
+          </div>
+          <h2 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight font-display">
+            Why the Colony?
+          </h2>
+          <p class="text-zinc-400 text-base sm:text-lg">
+            Empowering everyday people across every continent to capture the AI revolution together.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="relative rounded-3xl bg-zinc-900/80 border border-zinc-800/90 p-8 hover:border-amber-500/50 transition-all duration-300 group shadow-xl">
+            <h3 class="text-xl font-bold text-white mb-3 font-display">Breaking Geographic Borders</h3>
+            <p class="text-zinc-400 text-sm leading-relaxed">Why should only US institutions and billionaire hedge funds capture the AI revolution? Blockchain removes borders so global retail moves together.</p>
+          </div>
+          <div class="relative rounded-3xl bg-zinc-900/80 border border-zinc-800/90 p-8 hover:border-emerald-500/50 transition-all duration-300 group shadow-xl">
+            <h3 class="text-xl font-bold text-white mb-3 font-display">Strength in Numbers</h3>
+            <p class="text-zinc-400 text-sm leading-relaxed">One ant carries 50x its weight. Millions of everyday people across every continent build an unstoppable force.</p>
+          </div>
+          <div class="relative rounded-3xl bg-zinc-900/80 border border-zinc-800/90 p-8 hover:border-amber-500/50 transition-all duration-300 group shadow-xl">
+            <h3 class="text-xl font-bold text-white mb-3 font-display">Powered by Solana & Jupiter</h3>
+            <p class="text-zinc-400 text-sm leading-relaxed">Sub-second settlement, near-zero fees, and instant decentralized routing without legacy financial gatekeepers.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: US Institutions vs. The Global Colony -->
+    <section id="thesis" class="py-20 border-t border-zinc-800/80 relative z-10 bg-zinc-950/50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs font-mono font-medium">
+            GEOGRAPHIC GATEKEEPING
+          </div>
+          <h2 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight font-display">
+            US Institutions vs. The Global Colony
+          </h2>
+          <p class="text-zinc-400 text-base sm:text-lg">
+            Compare Wall Street&apos;s geographic and financial walls with open Solana liquidity.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8">
+          <div class="rounded-3xl bg-zinc-900/60 border border-red-500/20 p-8 shadow-xl relative overflow-hidden space-y-6">
+            <div class="flex items-center justify-between border-b border-zinc-800 pb-4">
+              <h3 class="text-xl font-bold text-white font-display">Traditional AI Communities & Hedge Funds</h3>
+              <span class="font-mono text-xs px-2.5 py-1 rounded bg-red-500/10 text-red-400 border border-red-500/20">WALL STREET</span>
+            </div>
+            <ul class="space-y-4 text-sm text-zinc-300">
+              <li>• Reserved for billionaire funds, VCs, and US-accredited insiders.</li>
+              <li>• Blocked by cross-border brokerage restrictions, heavy paperwork, and banking delays.</li>
+              <li>• Trillion-dollar valuations priced in before international retail can ever click &quot;Buy&quot;.</li>
+              <li>• Restricted to Wall Street trading hours.</li>
+            </ul>
+          </div>
+
+          <div class="rounded-3xl bg-zinc-900/80 border border-amber-500/40 p-8 shadow-xl relative overflow-hidden space-y-6 glow-amber">
+            <div class="flex items-center justify-between border-b border-zinc-800 pb-4">
+              <h3 class="text-xl font-bold text-white font-display">The $ANT Global Colony on Solana</h3>
+              <span class="font-mono text-xs px-2.5 py-1 rounded bg-amber-500/10 text-amber-400 border border-amber-500/30">BORDERLESS</span>
+            </div>
+            <ul class="space-y-4 text-sm text-zinc-300">
+              <li>• Equal access from Mumbai to Manila, Lagos to London, São Paulo to Seoul.</li>
+              <li>• No bank approvals, no minimum balance, no geographic borders—just a Solana wallet.</li>
+              <li>• Ground-floor decentralized entry via Jupiter DEX.</li>
+              <li>• Open 24/7/365 with 0% buy/sell tax.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Tokenomics & Security Checklist -->
+    <section id="tokenomics" class="py-20 border-t border-zinc-800/80 relative z-10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-mono font-medium">
+            TRANSPARENT & SECURE
+          </div>
+          <h2 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight font-display">
+            Tokenomics & Security
+          </h2>
+          <p class="text-zinc-400 text-base sm:text-lg">
+            Fairly engineered for the global colony. No hidden taxes, pure open distribution, and 100% security verified.
+          </p>
+        </div>
+
+        <div class="grid lg:grid-cols-2 gap-8">
+          <div class="bg-zinc-900/80 border border-zinc-800/90 rounded-3xl p-8 backdrop-blur-xl shadow-xl space-y-6">
+            <div class="flex items-center justify-between pb-6 border-b border-zinc-800">
+              <h3 class="text-xl font-bold text-white font-display">Token Metrics</h3>
+              <span class="font-mono text-xs px-3 py-1 rounded bg-amber-500/10 text-amber-400 border border-amber-500/30">SOLANA SPL</span>
+            </div>
+            <div class="space-y-4 font-mono text-sm">
+              <div class="flex justify-between items-center bg-zinc-950 p-4 rounded-xl border border-zinc-800/80">
+                <span class="text-zinc-400">Total Supply:</span>
+                <span class="text-white font-bold">1,000,000,000 $ANT</span>
+              </div>
+              <div class="flex justify-between items-center bg-zinc-950 p-4 rounded-xl border border-zinc-800/80">
+                <span class="text-zinc-400">Network / Blockchain:</span>
+                <span class="text-amber-400 font-bold">Solana</span>
+              </div>
+              <div class="flex justify-between items-center bg-zinc-950 p-4 rounded-xl border border-zinc-800/80">
+                <span class="text-zinc-400">Buy / Sell Tax:</span>
+                <span class="text-emerald-400 font-bold">0% (Zero Tax)</span>
+              </div>
+              <div class="flex justify-between items-center bg-zinc-950 p-4 rounded-xl border border-zinc-800/80">
+                <span class="text-zinc-400">Liquidity Pool:</span>
+                <span class="text-white font-bold">Raydium & Jupiter Pool</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-zinc-900/80 border border-zinc-800/90 rounded-3xl p-8 backdrop-blur-xl shadow-xl space-y-6">
+            <div class="flex items-center justify-between pb-6 border-b border-zinc-800">
+              <h3 class="text-xl font-bold text-white font-display">Launch Security Checklist</h3>
+              <span class="font-mono text-xs px-3 py-1 rounded bg-emerald-500/10 text-emerald-400 border border-emerald-500/30">VERIFIED SAFE</span>
+            </div>
+            <div class="space-y-4">
+              <div class="flex items-center gap-4 bg-zinc-950 p-4 rounded-xl border border-zinc-800/80">
+                <div class="w-8 h-8 rounded-full bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 shrink-0">✓</div>
+                <div>
+                  <h4 class="text-sm font-bold text-white">Mint Authority Revoked</h4>
+                  <p class="text-xs text-zinc-400">No new tokens can ever be minted. Fixed max supply guaranteed.</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-4 bg-zinc-950 p-4 rounded-xl border border-zinc-800/80">
+                <div class="w-8 h-8 rounded-full bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 shrink-0">✓</div>
+                <div>
+                  <h4 class="text-sm font-bold text-white">Freeze Authority Revoked</h4>
+                  <p class="text-xs text-zinc-400">Token transfers remain fully unconstrained and decentralized.</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-4 bg-zinc-950 p-4 rounded-xl border border-zinc-800/80">
+                <div class="w-8 h-8 rounded-full bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 shrink-0">✓</div>
+                <div>
+                  <h4 class="text-sm font-bold text-white">Fair Launch via Jupiter</h4>
+                  <p class="text-xs text-zinc-400">Equal opportunity for all participants worldwide with anti-bot routing.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Roadmap -->
+    <section id="roadmap" class="py-20 border-t border-zinc-800/80 relative z-10 bg-zinc-950/50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs font-mono font-medium">
+            STRATEGIC CAMPAIGN
+          </div>
+          <h2 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight font-display">
+            The March
+          </h2>
+          <p class="text-zinc-400 text-base sm:text-lg">
+            Our 3-phase tactical rollout to unite global retail into the premier AI movement on Solana.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="relative rounded-3xl bg-zinc-900/80 border border-amber-500/40 p-8 shadow-xl flex flex-col justify-between group">
+            <div class="space-y-4">
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-xs px-3 py-1 rounded bg-amber-500/20 text-amber-400 border border-amber-500/50 font-bold">PHASE 01</span>
+                <span class="text-xs font-mono text-zinc-500">STAGE 1</span>
+              </div>
+              <h3 class="text-2xl font-bold text-white font-display">Colony Assembly</h3>
+              <p class="text-zinc-400 text-sm leading-relaxed">Official portal live, global X & Telegram community mobilization, liquidity pool & security setup on Solana.</p>
+            </div>
+            <div class="mt-8 pt-4 border-t border-zinc-800/80 flex items-center justify-between text-xs font-mono text-amber-400">
+              <span>STATUS</span>
+              <span>ACTIVE</span>
+            </div>
+          </div>
+
+          <div class="relative rounded-3xl bg-zinc-900/80 border border-zinc-800/90 p-8 shadow-xl flex flex-col justify-between group hover:border-emerald-500/40 transition-all">
+            <div class="space-y-4">
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-xs px-3 py-1 rounded bg-zinc-800 text-zinc-300 border border-zinc-700 font-bold">PHASE 02</span>
+                <span class="text-xs font-mono text-zinc-500">STAGE 2</span>
+              </div>
+              <h3 class="text-2xl font-bold text-white font-display">Jupiter Deployment</h3>
+              <p class="text-zinc-400 text-sm leading-relaxed">$ANT live on Jupiter & Raydium, Mint & Freeze authority revoked, LP burned, DexScreener & Birdeye indexing.</p>
+            </div>
+            <div class="mt-8 pt-4 border-t border-zinc-800/80 flex items-center justify-between text-xs font-mono text-zinc-500">
+              <span>VENUE</span>
+              <span>JUPITER DEX</span>
+            </div>
+          </div>
+
+          <div class="relative rounded-3xl bg-zinc-900/80 border border-zinc-800/90 p-8 shadow-xl flex flex-col justify-between group hover:border-amber-500/40 transition-all">
+            <div class="space-y-4">
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-xs px-3 py-1 rounded bg-zinc-800 text-zinc-300 border border-zinc-700 font-bold">PHASE 03</span>
+                <span class="text-xs font-mono text-zinc-500">STAGE 3</span>
+              </div>
+              <h3 class="text-2xl font-bold text-white font-display">Global Swarm</h3>
+              <p class="text-zinc-400 text-sm leading-relaxed">Viral AI-market campaigns spanning 190+ countries, 10,000+ colony holders, CEX listings, and community-led initiatives.</p>
+            </div>
+            <div class="mt-8 pt-4 border-t border-zinc-800/80 flex items-center justify-between text-xs font-mono text-zinc-500">
+              <span>TARGET</span>
+              <span>GLOBAL SCALE</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: How to Buy -->
+    <section id="buy" class="py-20 border-t border-zinc-800/80 relative z-10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs font-mono font-medium">
+            SIMPLE 3-STEP GUIDE
+          </div>
+          <h2 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight font-display">
+            How to Buy $ANT
+          </h2>
+          <p class="text-zinc-400 text-base sm:text-lg">
+            Follow these three practical steps to acquire $ANT from anywhere on Earth.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="bg-zinc-900/80 border border-zinc-800/90 rounded-3xl p-8 shadow-xl relative">
+            <div class="absolute -top-4 -left-4 w-10 h-10 rounded-2xl bg-amber-500 text-black font-extrabold font-mono flex items-center justify-center text-lg shadow-lg">01</div>
+            <h3 class="text-xl font-bold text-white mb-3 font-display mt-2">Get a Solana Wallet</h3>
+            <p class="text-zinc-400 text-sm leading-relaxed">Download <strong class="text-white">Phantom</strong> or <strong class="text-white">Solflare</strong> on mobile or browser to store and manage your SOL and tokens securely from any country.</p>
+          </div>
+          <div class="bg-zinc-900/80 border border-zinc-800/90 rounded-3xl p-8 shadow-xl relative">
+            <div class="absolute -top-4 -left-4 w-10 h-10 rounded-2xl bg-emerald-500 text-black font-extrabold font-mono flex items-center justify-center text-lg shadow-lg">02</div>
+            <h3 class="text-xl font-bold text-white mb-3 font-display mt-2">Fund with SOL</h3>
+            <p class="text-zinc-400 text-sm leading-relaxed">Buy Solana (SOL) on any exchange or peer-to-peer network globally and transfer it to your personal Solana wallet address.</p>
+          </div>
+          <div class="bg-zinc-900/80 border border-zinc-800/90 rounded-3xl p-8 shadow-xl relative">
+            <div class="absolute -top-4 -left-4 w-10 h-10 rounded-2xl bg-amber-500 text-black font-extrabold font-mono flex items-center justify-center text-lg shadow-lg">03</div>
+            <h3 class="text-xl font-bold text-white mb-3 font-display mt-2">Swap on Jupiter</h3>
+            <p class="text-zinc-400 text-sm leading-relaxed">Copy the official <strong class="text-amber-400">$ANT</strong> Contract Address from this page and swap SOL for $ANT instantly on <strong class="text-white">jup.ag</strong>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-zinc-800/80 bg-zinc-950 py-16 text-zinc-400 text-sm relative z-10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+        <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+          <div class="flex items-center gap-3">
+            <span class="font-extrabold text-white font-display tracking-tight text-lg">ARMY OF ANTS</span>
+            <span class="font-mono text-xs text-amber-400">$ANT</span>
+          </div>
+          <div class="flex items-center gap-6 font-mono text-xs">
+            <a href="https://x.com/armyofANT" target="_blank" rel="noopener noreferrer" class="hover:text-amber-400 transition-colors">X (Twitter)</a>
+            <a href="https://t.me/ArmyofAnts" target="_blank" rel="noopener noreferrer" class="hover:text-amber-400 transition-colors">Telegram</a>
+          </div>
+        </div>
+        <div class="p-6 bg-zinc-900/50 border border-zinc-800/80 rounded-2xl text-xs text-zinc-400 font-sans leading-relaxed space-y-3">
+          <div class="text-amber-400 font-mono font-bold uppercase tracking-wider">Mandatory Regulatory & Compliance Disclaimer</div>
+          <p>&quot;$ANT (Army of Ants) is a community-driven meme and narrative cryptocurrency created solely for entertainment, community expression, and cultural engagement on the Solana blockchain. $ANT is not affiliated with, endorsed by, or representative of Anthropic, any AI company, or any private equity offering. Nothing on this website constitutes financial advice, investment solicitation, legal advice, or an offer of securities.&quot;</p>
+        </div>
+        <div class="pt-6 border-t border-zinc-900 text-xs text-zinc-500 font-mono text-center">
+          © 2026 Army of Ants ($ANT) Colony. All rights reserved. Built on Solana.
+        </div>
+      </div>
+    </footer>
+
+  </body>
+</html>
